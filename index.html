@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CHROMASHIFT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="page">
+    <header>
+      <div class="logo">ChromaShift</div>
+      <div class="tagline">Interactive Color Explorer</div>
+    </header>
+
+    <div class="color-card">
+      <div class="hex-display">
+        <div class="swatch" id="swatch"></div>
+        <div class="hex-info">
+          <div class="hex-value" id="hexVal">#3399CC</div>
+          <div class="rgb-value" id="rgbVal">RGB(51, 153, 204)</div>
+        </div>
+      </div>
+
+      <div class="sliders">
+        <div class="slider-row">
+          <label>Hue <span id="hueNum">210°</span></label>
+          <input type="range" id="hue-slider" min="0" max="360" value="210"/>
+        </div>
+        <div class="slider-row">
+          <label>Saturation <span id="satNum">80%</span></label>
+          <input type="range" id="sat-slider" min="0" max="100" value="80"/>
+        </div>
+        <div class="slider-row">
+          <label>Lightness <span id="litNum">50%</span></label>
+          <input type="range" id="lit-slider" min="5" max="95" value="50"/>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="palette-label">Harmony Palette</div>
+      <div class="palette" id="palette"></div>
+
+      <div class="btn-row">
+        <button class="btn-random" id="randomBtn">⟳ Random</button>
+        <button class="btn-copy" id="copyBtn">Copy HEX</button>
+      </div>
+
+      <div class="history-label">History</div>
+      <div class="history-strip" id="history"></div>
+    </div>
+  </div>
+
+  <div id="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
